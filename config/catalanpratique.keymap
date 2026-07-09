@@ -21,6 +21,11 @@
             bindings = <&kp CAPSLOCK>;
             key-positions = <15 20>;
         };
+
+        config {
+            bindings = <&mo 5>;
+            key-positions = <37 40>;
+        };
     };
 
     keymap {
@@ -36,10 +41,10 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&none  &kp A           &kp Z           &kp E             &kp R        &kp T        &kp Y        &kp U          &kp I              &kp O            &kp P            &none
-&none  &mt LEFT_GUI Q  &mt LEFT_ALT S  &mt LEFT_SHIFT D  &mt F LCTRL  &kp G        &kp H        &mt RCTRL J    &mt RIGHT_SHIFT K  &mt RIGHT_ALT L  &mt RIGHT_GUI M  &none
-&none  &kp W           &kp X           &kp C             &kp V        &kp B        &kp N        &kp COMMA      &kp SEMICOLON      &kp COLON        &kp EXCLAMATION  &none
-                                       &none             &mo 1        &kp ENTER    &lt 2 SPACE  &kp BACKSPACE  &none
+&kp ESCAPE  &kp A           &kp Z           &kp E             &kp R            &kp T          &kp Y        &mt U U       &kp I              &kp O            &kp P            &kp CARET
+&none       &mt LEFT_GUI Q  &mt LEFT_ALT S  &mt LEFT_SHIFT D  &mt F LCTRL      &kp G          &kp H        &mt RCTRL J   &mt RIGHT_SHIFT K  &mt RIGHT_ALT L  &mt RIGHT_GUI M  &none
+&none       &kp W           &kp X           &mt C C           &kp V            &kp B          &kp N        &kp COMMA     &kp SEMICOLON      &kp COLON        &kp EXCLAMATION  &none
+                                            &none             &lt 1 BACKSPACE  &lt 3 ENTER    &lt 4 SPACE  &lt 2 DELETE  &none
             >;
         };
 
@@ -53,10 +58,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp TAB     &kp N1        &kp N2        &kp N3        &kp N4        &kp N5          &kp N6    &kp N7    &kp N8    &kp N9     &kp N0  &kp BSPC
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT  &trans  &trans
-&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans    &trans    &trans    &trans     &trans  &trans
-                                        &kp LGUI      &trans        &kp SPACE       &kp RET   &trans    &kp RALT
+&trans  &none   &none     &none         &kp LC(C)  &kp LC(V)    &none   &none   &none   &none   &none   &none
+&none   &trans  &kp HOME  &kp UP_ARROW  &kp END    &trans       &none   &none   &none   &none   &trans  &trans
+&none   &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &trans       &trans  &trans  &trans  &trans  &trans  &trans
+                          &none         &trans     &trans       &trans  &trans  &none
             >;
         };
 
@@ -70,10 +75,38 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp TAB    &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT    &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp BSPC
-&kp LCTRL  &trans    &trans  &trans    &trans    &trans       &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT  &kp BSLH  &kp GRAVE
-&kp LSHFT  &trans    &trans  &trans    &trans    &trans       &kp UNDER  &kp PLUS   &kp LBRC   &kp RBRC  &kp PIPE  &kp TILDE
-                             &kp LGUI  &trans    &kp SPACE    &kp RET    &trans     &kp RALT
+&none  &kp AMPERSAND  &kp E  &kp DOUBLE_QUOTES  &kp SQT  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp E   &none  &none  &kp AT_SIGN  &none
+&none  &none          &none  &none              &none    &kp LEFT_BRACKET        &kp RIGHT_BRACKET      &none   &none  &none  &none        &none
+&none  &none          &none  &none              &none    &kp LEFT_BRACE          &kp RIGHT_BRACE        &none   &none  &none  &none        &none
+                             &none              &trans   &trans                  &trans                 &trans  &none
+            >;
+        };
+
+        numpad {
+            display-name = "NumPad";
+            bindings = <
+&kp SLASH  &kp ASTERISK  &kp N7        &kp N8        &kp N9        &kp EQUAL    &none   &none   &none  &none  &none  &none
+&kp MINUS  &kp PLUS      &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SLASH    &none   &none   &none  &none  &none  &none
+&none      &kp N0        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp COMMA    &none   &none   &none  &none  &none  &none
+                                       &none         &trans        &trans       &trans  &trans  &none
+            >;
+        };
+
+        extras {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
+            >;
+        };
+
+        configuration {
+            bindings = <
+&bootloader  &trans  &trans  &trans  &bt BT_CLR_ALL  &bt BT_SEL 2    &trans  &trans  &trans  &trans  &trans  &studio_unlock
+&trans       &trans  &trans  &trans  &bt BT_CLR      &bt BT_SEL 1    &trans  &trans  &trans  &trans  &trans  &trans
+&trans       &trans  &trans  &trans  &trans          &bt BT_SEL 0    &trans  &trans  &trans  &trans  &trans  &trans
+                             &trans  &trans          &trans          &trans  &trans  &trans
             >;
         };
     };
