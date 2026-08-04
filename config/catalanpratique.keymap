@@ -42,10 +42,10 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&bootloader  &kp FR_A         &kp FR_Z           &kp FR_E             &kp FR_R        &kp FR_T               &kp FR_Y        &kp FR_U          &kp FR_I              &kp FR_O            &kp FR_P            &kp FR_N1
-&kp FR_N2  &mt LEFT_GUI FR_Q  &mt LEFT_ALT FR_S  &mt LEFT_SHIFT FR_D  &mt LCTRL FR_F  &kp FR_G               &kp FR_H        &mt RCTRL FR_J    &mt RIGHT_SHIFT FR_K  &mt RIGHT_ALT FR_L  &mt RIGHT_GUI FR_M  &kp FR_N3
-&kp FR_N3  &kp FR_W           &kp FR_X           &kp FR_C             &kp FR_V        &kp FR_B               &kp FR_N        &kp FR_COMMA      &kp FR_SEMICOLON      &kp FR_COLON        &kp FR_EXCLAMATION  &kp FR_N3
-                                                 &kp FR_A             &kp FR_B        &kp ENTER              &kp FR_A        &kp FR_B          &kp FR_C
+&kp ESCAPE  &kp FR_A           &kp FR_Z           &kp FR_E               &kp FR_R         &kp FR_T       &kp FR_Y     &mt FR_U_GRAVE FR_U  &kp FR_I              &kp FR_O            &kp FR_P            &kp FR_CARET
+&none       &mt LEFT_GUI FR_Q  &mt LEFT_ALT FR_S  &mt LEFT_SHIFT FR_D    &mt LCTRL FR_F   &kp FR_G       &kp FR_H     &mt RCTRL FR_J       &mt RIGHT_SHIFT FR_K  &mt RIGHT_ALT FR_L  &mt RIGHT_GUI FR_M  &none
+&none       &kp FR_W           &kp FR_X           &mt FR_C_CEDILLA FR_C  &kp FR_V         &kp FR_B       &kp FR_N     &kp FR_COMMA         &kp FR_SEMICOLON      &kp FR_COLON        &kp FR_EXCLAMATION  &none
+                                                  &none                  &lt 1 BACKSPACE  &lt 3 ENTER    &lt 4 SPACE  &lt 2 DELETE         &none
             >;
         };
 
@@ -59,10 +59,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&trans  &none   &none     &kp LC(R)     &kp LC(C)  &kp LC(V)     &none   &none   &none   &none   &none   &none
-&none   &trans  &kp HOME  &kp UP_ARROW  &kp END    &kp LA(F4)    &none   &none   &none   &none   &trans  &trans
-&none   &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &kp LC(W)     &trans  &trans  &trans  &trans  &trans  &trans
-                          &none         &trans     &trans        &trans  &trans  &none
+&trans  &none  &none     &kp LC(R)     &kp LC(C)  &kp LC(V)     &none   &none   &none  &none  &none  &none
+&none   &none  &kp HOME  &kp UP_ARROW  &kp END    &kp LA(F4)    &none   &none   &none  &none  &none  &none
+&none   &none  &kp LEFT  &kp DOWN      &kp RIGHT  &kp LC(W)     &none   &none   &none  &none  &none  &none
+                         &none         &trans     &trans        &trans  &trans  &none
             >;
         };
 
@@ -76,10 +76,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&none  &kp AMPERSAND  &kp E  &kp DOUBLE_QUOTES  &kp SQT  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp E   &none  &none  &kp AT_SIGN  &none
-&none  &none          &none  &none              &none    &kp LEFT_BRACKET        &kp RIGHT_BRACKET      &none   &none  &none  &none        &none
-&none  &none          &none  &none              &none    &kp LEFT_BRACE          &kp RIGHT_BRACE        &none   &none  &none  &none        &none
-                             &none              &trans   &trans                  &trans                 &trans  &none
+&none  &kp AMPERSAND  &kp FR_E_ACUTE  &kp DOUBLE_QUOTES  &kp SQT       &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp FR_E_GRAVE     &none  &kp AT  &none  &none
+&none  &none          &none           &none              &kp FR_MINUS  &kp LEFT_BRACKET        &kp RIGHT_BRACKET      &kp FR_UNDERSCORE  &none  &none   &none  &none
+&none  &none          &none           &none              &none         &kp LEFT_BRACE          &kp RIGHT_BRACE        &none              &none  &none   &none  &none
+                                      &none              &trans        &trans                  &trans                 &trans             &none
             >;
         };
 
