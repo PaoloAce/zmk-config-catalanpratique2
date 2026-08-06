@@ -56,20 +56,20 @@
         raise_layer {
             display-name = "Raise Layer";
             bindings = <
-&none  &kp FR_AMPS  &kp FR_E_ACUTE  &kp DOUBLE_QUOTES  &kp FR_SQT    &kp FR_LPAR    &kp FR_RPAR  &kp FR_E_GRAVE     &none  &kp FR_AT  &none  &none
-&none  &none        &none           &none              &kp FR_MINUS  &kp FR_LBKT    &kp FR_RBKT  &kp FR_UNDERSCORE  &none  &none      &none  &none
-&none  &none        &none           &none              &none         &kp FR_LBRC    &kp FR_RBRC  &none              &none  &none      &none  &none
-                                    &none              &trans        &trans         &trans       &trans             &none
+&none  &kp FR_AMPS  &kp FR_E_ACUTE  &kp FR_DQT    &kp FR_SQT    &kp FR_LPAR    &kp FR_RPAR  &kp FR_E_GRAVE     &none  &kp FR_AT  &none  &none
+&none  &none        &none           &none         &kp FR_MINUS  &kp FR_LBKT    &kp FR_RBKT  &kp FR_UNDERSCORE  &none  &none      &none  &none
+&none  &none        &none           &none         &none         &kp FR_LBRC    &kp FR_RBRC  &none              &none  &none      &none  &none
+                                    &none         &trans        &trans         &trans       &trans             &none
             >;
         };
 
         numpad {
             display-name = "NumPad";
             bindings = <
-&kp SLASH  &kp ASTERISK  &kp FR_N7  &kp FR_N8  &kp FR_N9  &kp EQUAL    &none   &none   &none  &none  &none  &none
-&kp MINUS  &kp PLUS      &kp FR_N4  &kp FR_N5  &kp FR_N6  &kp SLASH    &none   &none   &none  &none  &none  &none
-&none      &kp N0        &kp FR_N1  &kp FR_N2  &kp FR_N3  &kp COMMA    &none   &none   &none  &none  &none  &none
-                                    &none      &trans     &trans       &trans  &trans  &none
+&kp FR_SLASH  &kp FR_ASTERISK  &kp FR_N7  &kp FR_N8  &kp FR_N9  &kp FR_EQUAL    &none   &none   &none  &none  &none  &none
+&kp FR_MINUS  &kp FR_PLUS      &kp FR_N4  &kp FR_N5  &kp FR_N6  &kp FR_SLASH    &none   &none   &none  &none  &none  &none
+&none         &kp FR_N0        &kp FR_N1  &kp FR_N2  &kp FR_N3  &kp FR_COMMA    &none   &none   &none  &none  &none  &none
+                                          &none      &trans     &trans          &trans  &trans  &none
             >;
         };
 
