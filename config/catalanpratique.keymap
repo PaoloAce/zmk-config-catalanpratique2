@@ -45,10 +45,10 @@
         lower_layer {
             display-name = "Lower Layer";
             bindings = <
-&trans  &none  &none     &kp LC(R)     &kp LG(C)  &kp LG(V)                &none   &none   &none  &none  &none  &none
-&none   &none  &kp HOME  &kp UP_ARROW  &kp END    &mt LG(FR_Q) LG(FR_W)    &none   &none   &none  &none  &none  &none
-&none   &none  &kp LEFT  &kp DOWN      &kp RIGHT  &kp LG(FR_T)             &none   &none   &none  &none  &none  &none
-                         &none         &trans     &trans                   &trans  &trans  &none
+&trans  &none  &none     &mt LG(FR_X) LG(FR_C)  &kp LG(FR_V)  &kp LG(FR_R)             &none   &none   &none  &none  &none  &none
+&none   &none  &kp HOME  &kp UP_ARROW           &kp END       &kp LG(FR_T)             &none   &none   &none  &none  &none  &none
+&none   &none  &kp LEFT  &kp DOWN               &kp RIGHT     &mt LG(FR_Q) LG(FR_W)    &none   &none   &none  &none  &none  &none
+                         &none                  &trans        &trans                   &trans  &trans  &none
             >;
         };
 
