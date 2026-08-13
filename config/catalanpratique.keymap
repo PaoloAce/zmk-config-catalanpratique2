@@ -41,19 +41,19 @@
         default_layer {
             display-name = "Default Layer";
             bindings = <
-&kp ESCAPE  &kp FR_A        &kp FR_Z       &kp FR_E               &kp FR_R         &kp FR_T       &kp FR_Y     &mt FR_U_GRAVE FR_U  &kp FR_I          &kp FR_O       &kp FR_P            &kp FR_CARET
-&kp TAB     &mt LCTRL FR_Q  &mt LALT FR_S  &mt LSHFT FR_D         &mt LGUI FR_F    &kp FR_G       &kp FR_H     &mt RGUI FR_J        &mt RSHFT FR_K    &mt RALT FR_L  &mt RCTRL FR_M      &none
-&none       &kp FR_W        &kp FR_X       &mt FR_C_CEDILLA FR_C  &kp FR_V         &kp FR_B       &kp FR_N     &kp FR_COMMA         &kp FR_SEMICOLON  &kp FR_COLON   &kp FR_EXCLAMATION  &none
-                                           &none                  &lt 1 BACKSPACE  &lt 3 ENTER    &lt 4 SPACE  &lt 2 BACKSPACE      &none
+&kp ESCAPE  &kp FR_A        &kp FR_Z       &kp FR_E               &kp FR_R         &kp FR_T       &kp FR_Y     &kp FR_U         &kp FR_I          &kp FR_O       &kp FR_P            &kp FR_CARET
+&kp TAB     &mt LCTRL FR_Q  &mt LALT FR_S  &mt LSHFT FR_D         &mt LGUI FR_F    &kp FR_G       &kp FR_H     &mt RGUI FR_J    &mt RSHFT FR_K    &mt RALT FR_L  &mt RCTRL FR_M      &none
+&none       &kp FR_W        &kp FR_X       &mt FR_C_CEDILLA FR_C  &kp FR_V         &kp FR_B       &kp FR_N     &kp FR_COMMA     &kp FR_SEMICOLON  &kp FR_COLON   &kp FR_EXCLAMATION  &none
+                                           &none                  &lt 1 BACKSPACE  &lt 3 ENTER    &lt 4 SPACE  &lt 2 BACKSPACE  &none
             >;
         };
 
         lower_layer {
             display-name = "Lower Layer";
             bindings = <
-&trans  &none  &mt LG(FR_X) LG(C)  &kp UP          &kp LG(FR_V)     &kp LG(FR_R)             &none   &none   &none  &none  &none  &none
+&trans  &none  &mt LG(FR_X) LG(C)  &kp UP          &kp LG(FR_V)     &mt LG(FR_Q) LG(FR_W)    &none   &none   &none  &none  &none  &none
 &none   &none  &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LG(FR_T)             &none   &none   &none  &none  &none  &none
-&none   &none  &none               &none           &none            &mt LG(FR_Q) LG(FR_W)    &none   &none   &none  &none  &none  &none
+&none   &none  &none               &none           &none            &kp LG(R)                &none   &none   &none  &none  &none  &none
                                    &none           &trans           &trans                   &trans  &trans  &none
             >;
         };
@@ -61,9 +61,9 @@
         raise_layer {
             display-name = "Raise Layer";
             bindings = <
-&none  &kp FR_AMPS  &kp FR_E_ACUTE  &kp FR_DQT  &kp FR_SQT    &kp FR_LPAR    &kp FR_RPAR  &kp FR_E_GRAVE     &none  &kp FR_AT  &none  &none
-&none  &none        &none           &none       &kp FR_MINUS  &kp FR_LBKT    &kp FR_RBKT  &kp FR_UNDERSCORE  &none  &none      &none  &none
-&none  &none        &none           &none       &none         &kp FR_LBRC    &kp FR_RBRC  &none              &none  &none      &none  &none
+&none  &kp FR_AMPS  &kp FR_E_ACUTE  &kp FR_DQT  &kp FR_SQT    &kp FR_LPAR    &kp FR_RPAR  &kp FR_U_GRAVE     &kp FR_E_GRAVE  &kp FR_A_GRAVE  &kp AT  &none
+&none  &none        &none           &none       &kp FR_MINUS  &kp FR_LBKT    &kp FR_RBKT  &kp FR_UNDERSCORE  &none           &none           &none   &none
+&none  &none        &none           &none       &none         &kp FR_LBRC    &kp FR_RBRC  &none              &none           &none           &none   &none
                                     &none       &trans        &trans         &trans       &trans             &none
             >;
         };
